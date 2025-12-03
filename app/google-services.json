@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418894042636",
+    "project_id": "rentaloapp-42c0f",
+    "storage_bucket": "rentaloapp-42c0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418894042636:android:b96b11698d28b5b668c029",
+        "android_client_info": {
+          "package_name": "com.example.rentaloapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_up7I6mFOoajKUJGO8ggYa-p7cZqlnic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
